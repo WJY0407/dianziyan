@@ -1,0 +1,13 @@
+C:\Users\28229\source\repos\HALCON_app1\bin\x86\Debug\HALCON_app1.exe.config
+C:\Users\28229\source\repos\HALCON_app1\bin\x86\Debug\HALCON_app1.exe
+C:\Users\28229\source\repos\HALCON_app1\bin\x86\Debug\HALCON_app1.pdb
+C:\Users\28229\source\repos\HALCON_app1\bin\x86\Debug\halcondotnet.dll
+C:\Users\28229\source\repos\HALCON_app1\bin\x86\Debug\halcondotnet.xml
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_app1.csproj.AssemblyReference.cache
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_app1.Form1.resources
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_app1.Properties.Resources.resources
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_app1.csproj.GenerateResource.cache
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_app1.csproj.CoreCompileInputs.cache
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_a.4B3B8DDF.Up2Date
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_app1.exe
+C:\Users\28229\source\repos\HALCON_app1\obj\x86\Debug\HALCON_app1.pdb
